@@ -1,4 +1,4 @@
-In Linux, journal logs refer to logs managed by the systemd-journald service, which is part of the systemd system and service manager. These logs capture system messages, including:
+1. In Linux, journal logs refer to logs managed by the systemd-journald service, which is part of the systemd system and service manager. These logs capture system messages, including:
 
 Boot logs
 Kernel messages
