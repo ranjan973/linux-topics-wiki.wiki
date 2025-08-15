@@ -24,9 +24,9 @@ vmstat
 🔧 Create a Swap File
 
 📝 Make Swap Persistent
-Add to /etc/fstab:
-/swapfile none swap sw 0 0
+    Add to /etc/fstab:
+    /swapfile none swap sw 0 0
 
 ❌ Disable Swap
-sudo swapoff -a
+   sudo swapoff -a
 
