@@ -46,3 +46,35 @@ Permissions: Controlled via chmod, chown, and umask.
 
 Inodes: Metadata structure that stores info about files (not the name).
 
+The PATH variable in Linux is an environment variable that tells the shell where to look for executable files when you type a command.
+
+🧠 What is PATH?
+When you run a command like ls or python, the shell doesn’t search the entire file system.
+Instead, it looks in the directories listed in the PATH variable.
+If the command is found in one of those directories, it runs. If not, you get a “command not found” error.
+
+View Your Current PATH
+
+echo $PATH
+Typical output:
+
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+Each path is separated by a colon (:).
+
+Add a Directory to PATH
+
+Let’s say you have scripts in /home/anand/scripts:
+
+export PATH=$PATH:/home/anand/scripts
+
+To make it permanent, add it to your shell config file:
+
+For Bash: ~/.bashrc
+
+For Zsh: ~/.zshrc
+
+echo 'export PATH=$PATH:/home/anand/scripts' >> ~/.bashrc
+source ~/.bashrc
+
+
