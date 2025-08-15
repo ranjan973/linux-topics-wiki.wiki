@@ -25,18 +25,8 @@ vmstat
 
 📝 Make Swap Persistent
 Add to /etc/fstab:
-
 /swapfile none swap sw 0 0
-❌ Disable Swap
 
-🧪 Best Practices for DevOps
-Monitor swap usage in production environments to avoid performance bottlenecks.
-Tune swappiness based on workload:
-Low for latency-sensitive apps (e.g., databases).
-Higher for batch processing or memory-intensive tasks.
-Use swap sparingly on SSDs to reduce wear.
-Automate swap management with configuration management tools like Ansible or Puppet.
-🧠 Advanced Topics
-ZRAM: Compressed RAM-based swap for better performance.
-Swapiness tuning per cgroup (with cgroup v2).
-Swap accounting in containers (especially with Docker and Kubernetes).
+❌ Disable Swap
+sudo swapoff -a
+
