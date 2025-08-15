@@ -36,3 +36,13 @@ The Linux file system is organized as a single-rooted tree, starting from / (the
 
 /run | Runtime data for processes since boot.
 
+Key Concepts
+
+Everything is a file: Devices, processes, sockets — all represented as files.
+
+Mounting: External file systems (USB, network shares) are mounted into the hierarchy.
+
+Permissions: Controlled via chmod, chown, and umask.
+
+Inodes: Metadata structure that stores info about files (not the name).
+
