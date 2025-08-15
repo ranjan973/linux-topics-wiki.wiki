@@ -5,7 +5,9 @@ Kernel messages
 Service status updates
 Application logs (if configured)
 Security and authentication events
+
 📦 Key Features of Journal Logs
+
 Binary format: Unlike traditional text-based logs (like /var/log/messages), journal logs are stored in a compressed binary format.
 Centralized logging: Collects logs from various sources into one place.
 Structured entries: Each log entry includes metadata like timestamp, service name, PID, etc.
@@ -30,5 +32,7 @@ journalctl --disk-usage	Show journal log disk usage
 journalctl --vacuum-time=7d	Delete logs older than 7 days
 
 📁 Log Storage Location
+
 Persistent logs: /var/log/journal/
+
 Volatile logs: /run/log/journal/ (cleared on reboot)
