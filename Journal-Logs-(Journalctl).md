@@ -16,11 +16,17 @@ Here are some useful journalctl commands to view and manage journal logs:
 
 ### ****Command	Description****
 journalctl	View all logs
+
 journalctl -b	Logs from the current boot
+
 journalctl -u <service>	Logs for a specific service (e.g., sshd)
+
 journalctl --since "1 hour ago"	Logs from the last hour
+
 journalctl -f	Follow logs in real-time (like tail -f)
+
 journalctl --disk-usage	Show journal log disk usage
+
 journalctl --vacuum-time=7d	Delete logs older than 7 days
 
 📁 Log Storage Location
